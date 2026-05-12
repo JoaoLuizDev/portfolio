@@ -76,6 +76,7 @@ export const FooterSection = (): JSX.Element => {
           name,
           email,
           message,
+          _replyto: email,
           _subject: `Contato via portfólio - ${name}`,
           _captcha: "false",
           _template: "table",

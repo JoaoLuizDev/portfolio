@@ -18,7 +18,7 @@ Portfólio pessoal focado em Cloud Computing, DevOps, FinOps, automação e solu
 <br />
 
 <a href="https://joaoluiztech.com.br" target="_blank">
-  <img src="https://img.shields.io/badge/Acessar%20site%20ao%20vivo-00ffee?style=for-the-badge&logo=google-chrome&logoColor=0f172a" alt="Acessar site ao vivo" />
+  <img src="https://img.shields.io/badge/Acessar%20site%20ao%20vivo-0f172a?style=for-the-badge&logo=google-chrome&logoColor=00e5ff&labelColor=111827" alt="Acessar site ao vivo" />
 </a>
 
 </div>
